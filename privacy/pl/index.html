@@ -2,8 +2,8 @@
 <style>body{font:17px/1.6 Georgia,serif;max-width:680px;margin:40px auto;padding:0 16px;color:#1f1b16;background:#fbf8f2}h1,h2{font-family:system-ui,sans-serif}a{color:#7a5a00}</style></head><body>
 <h1>Stash — Polityka prywatności</h1>
 <p><a href="../">English version</a></p>
-<p>Data wejścia w życie: 2026-12-16. Autor: Paweł Orzech, Warszawa, Polska — <a href="mailto:pawel@orzech.me">pawel@orzech.me</a></p>
-<p><strong>W skrócie: Stash nie zbiera o Tobie nic. Nie ma konta ani naszego serwera. Jedyne, co opuszcza telefon w sprawie samej aplikacji, to anonimowy raport o awarii, który możesz wyłączyć.</strong></p>
+<p>Data wejścia w życie: 2026-12-21. Autor: Paweł Orzech, Warszawa, Polska — <a href="mailto:pawel@orzech.me">pawel@orzech.me</a></p>
+<p><strong>W skrócie: Stash nie zbiera o Tobie nic. Nie ma konta. Jedyne, co opuszcza telefon w sprawie samej aplikacji, to anonimowy raport o awarii, wysyłany do Google i na własny serwer błędów autora, który możesz wyłączyć.</strong></p>
 <h2>Co zostaje na telefonie</h2>
 <p>Wszystko, co zapisujesz — linki, pobrane artykuły i obrazy, zakreślenia, notatki, tagi, postęp czytania i ustawienia — leży tylko w prywatnej pamięci aplikacji na Twoim urządzeniu. Nie mamy do tego wglądu.</p>
 <h2>Kiedy Stash korzysta z sieci</h2>
@@ -12,7 +12,12 @@
 <li><strong>Google Play Billing.</strong> Jednorazowy zakup i sprawdzenie statusu okresu próbnego idą przez Google Play. Płatność przetwarza Google na własnych zasadach (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). Nie dostajemy żadnych danych płatniczych.</li>
 <li><strong>Google Play In-App Review.</strong> Jeśli Google Play pokaże prośbę o ocenę, obsługuje ją w całości Google Play.</li>
 <li><strong>Opcjonalne podsumowania na urządzeniu.</strong> Jeśli włączysz podsumowania, Android może pobrać model Gemini Nano przez systemową usługę AICore. Podsumowania powstają na telefonie; tekst artykułu nie trafia do nas ani do żadnej chmury AI.</li>
-<li><strong>Raporty o błędach.</strong> Stash wysyła raporty o awariach przez Firebase Crashlytics (Google), wyłącznie po to, żeby znajdować i naprawiać błędy. Raport zawiera techniczny opis awarii (ślad stosu), model telefonu, wersję Androida i aplikacji oraz identyfikator instalacji, który generuje Crashlytics. Nie ma w nim zapisanych przez Ciebie artykułów, linków, notatek, zakreśleń ani tagów, a Stash nie ma konta, do którego dałoby się go przypisać. Google przetwarza te raporty według własnej polityki prywatności (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>) i warunków przetwarzania danych Firebase, a po 90 dniach je usuwa. Raporty są domyślnie włączone; wyłączysz je w <strong>Ustawienia, Diagnostyka, Wysyłaj raporty o błędach</strong> i wtedy nic więcej nie zostanie wysłane.</li>
+<li><strong>Raporty o błędach.</strong> Stash wysyła raporty o awariach w dwa miejsca, wyłącznie po to, żeby znajdować i naprawiać błędy.
+<ul>
+<li><strong>Firebase Crashlytics (Google).</strong> Raport zawiera techniczny opis awarii (ślad stosu), model telefonu, wersję Androida i aplikacji oraz identyfikator instalacji, który generuje Crashlytics. Google przetwarza te raporty według własnej polityki prywatności (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>) i warunków przetwarzania danych Firebase, a po 90 dniach je usuwa.</li>
+<li><strong>Własny serwer błędów autora (GlitchTip).</strong> Autor prowadzi go sam, na własnym serwerze w Niemczech (UE), pod adresem errors.orzech.me. To nie jest podmiot trzeci i nic nie jest sprzedawane ani udostępniane. Raport zawiera ślad stosu, model telefonu, wersję Androida oraz wersję i numer kompilacji aplikacji. Stash usuwa przed wysłaniem wszelkie identyfikatory użytkownika i instalacji, serwer nie zapisuje Twojego adresu IP, a raporty są kasowane automatycznie po 30 dniach.</li>
+</ul>
+Żaden z tych raportów nie zawiera zapisanych przez Ciebie artykułów, linków, notatek, zakreśleń ani tagów, a Stash nie ma konta, do którego dałoby się go przypisać. Raporty są domyślnie włączone; jeden przełącznik, <strong>Ustawienia, Diagnostyka, Wysyłaj raporty o błędach</strong>, wyłącza oba i wtedy nic więcej nie zostanie wysłane w żadne z tych miejsc.</li>
 </ol>
 <p>Bez analityki, bez reklam, bez trackerów.</p>
 <h2>Kopie zapasowe</h2>
