@@ -2,13 +2,19 @@
 <style>body{font:17px/1.6 Georgia,serif;max-width:680px;margin:40px auto;padding:0 16px;color:#1f1b16;background:#fbf8f2}h1,h2{font-family:system-ui,sans-serif}a{color:#7a5a00}</style></head><body>
 <h1>Stash — Polityka prywatności</h1>
 <p><a href="../">English version</a></p>
-<p>Data wejścia w życie: 2026-12-21. Autor: Paweł Orzech, Warszawa, Polska — <a href="mailto:pawel@orzech.me">pawel@orzech.me</a></p>
+<p>Data wejścia w życie: 2026-12-25. Autor: Paweł Orzech, Warszawa, Polska — <a href="mailto:pawel@orzech.me">pawel@orzech.me</a></p>
 <p><strong>W skrócie: Stash nie zbiera o Tobie nic. Nie ma konta. Jedyne, co opuszcza telefon w sprawie samej aplikacji, to anonimowy raport o awarii, wysyłany do Google i na własny serwer błędów autora, który możesz wyłączyć.</strong></p>
 <h2>Co zostaje na telefonie</h2>
-<p>Wszystko, co zapisujesz — linki, pobrane artykuły i obrazy, zakreślenia, notatki, tagi, postęp czytania i ustawienia — leży tylko w prywatnej pamięci aplikacji na Twoim urządzeniu. Nie mamy do tego wglądu.</p>
+<p>Wszystko, co zapisujesz — linki, pobrane artykuły i obrazy, zakreślenia, notatki, tagi, postęp czytania i ustawienia — a także ciasteczka i dane logowania z przeglądarki w aplikacji leży tylko w prywatnej pamięci aplikacji na Twoim urządzeniu. Nie mamy do tego wglądu.</p>
 <h2>Kiedy Stash korzysta z sieci</h2>
 <ol>
-<li><strong>Pobieranie zapisanych stron.</strong> Gdy zapisujesz link, telefon pobiera tę stronę i jej obrazy bezpośrednio z serwisu, tak jak przeglądarka. Serwis widzi zwykłe zapytanie z Twojego telefonu (adres IP i identyfikator przeglądarki). Stash nie wysyła własnych identyfikatorów ani ciasteczek z innych aplikacji.</li>
+<li><strong>Pobieranie zapisanych stron.</strong> Gdy zapisujesz link, telefon pobiera tę stronę i jej obrazy bezpośrednio z serwisu, tak jak przeglądarka. Serwis widzi zwykłe zapytanie z Twojego telefonu (adres IP i identyfikator przeglądarki). Pobieranie w tle nie uruchamia skryptów strony, nie wysyła własnych identyfikatorów Stasha i nie używa ciasteczek.
+<ul>
+<li><strong>Przechwytywanie w przeglądarce (opcjonalne).</strong> Jeśli strona się nie pobiera albo wymaga logowania lub sprawdzenia, że nie jesteś botem, możesz otworzyć ją w przeglądarce w aplikacji (Android WebView). Działa jak zwykła przeglądarka: strona uruchamia swoje skrypty, pobiera zasoby z innych serwerów, w tym własne skrypty śledzące, i może zapisać ciasteczka (ciasteczka stron trzecich są zablokowane) oraz inne dane witryny. Bezpieczne przeglądanie Google jest włączone, więc Android WebView może sprawdzać adresy stron w Google, żeby ostrzec przed niebezpiecznymi. Hasło trafia do strony, na której je wpisujesz, nie do nas.</li>
+<li><strong>Co &bdquo;Zapisz stronę&rdquo; przechowuje ze strony, na której jesteś zalogowany.</strong> Tekst artykułu, oczyszczoną kopię strony (bez skryptów i pól formularzy) i jej obrazy. Mogą się tam znaleźć Twoje dane osobowe widoczne na tej stronie. Żeby pobrać obrazy, Stash wysyła ciasteczka przeglądarki pasujące do ich adresu; pobieranie w tle nigdy nie używa ciasteczek.</li>
+<li><strong>Ciasteczka i logowania nie są usuwane automatycznie.</strong> Zostają na telefonie, dopóki nie stukniesz <strong>Wyczyść dane witryn przeglądarki</strong> (na pasku ekranu przechwytywania albo w <strong>Ustawienia, Prywatność</strong>), nie wyczyścisz pamięci aplikacji lub nie odinstalujesz Stasha. Wyjście z ekranu przechwytywania czyści pamięć podręczną stron, nie logowania.</li>
+</ul>
+</li>
 <li><strong>Google Play Billing.</strong> Jednorazowy zakup i sprawdzenie statusu okresu próbnego idą przez Google Play. Płatność przetwarza Google na własnych zasadach (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). Nie dostajemy żadnych danych płatniczych.</li>
 <li><strong>Google Play In-App Review.</strong> Jeśli Google Play pokaże prośbę o ocenę, obsługuje ją w całości Google Play.</li>
 <li><strong>Opcjonalne podsumowania na urządzeniu.</strong> Jeśli włączysz podsumowania, Android może pobrać model Gemini Nano przez systemową usługę AICore. Podsumowania powstają na telefonie; tekst artykułu nie trafia do nas ani do żadnej chmury AI.</li>
@@ -19,11 +25,11 @@
 </ul>
 Żaden z tych raportów nie zawiera zapisanych przez Ciebie artykułów, linków, notatek, zakreśleń ani tagów, a Stash nie ma konta, do którego dałoby się go przypisać. Raporty są domyślnie włączone; jeden przełącznik, <strong>Ustawienia, Diagnostyka, Wysyłaj raporty o błędach</strong>, wyłącza oba i wtedy nic więcej nie zostanie wysłane w żadne z tych miejsc.</li>
 </ol>
-<p>Bez analityki, bez reklam, bez trackerów.</p>
+<p>Sam Stash nie ma analityki, reklam ani trackerów. Strony otwierane w przeglądarce przechwytywania mogą mieć własne.</p>
 <h2>Kopie zapasowe</h2>
-<p>Własna kopia zapasowa Androida (kopia konta Google i przenoszenie z urządzenia na urządzenie) może obejmować bazę i ustawienia Stasha, jeśli masz ją włączoną w ustawieniach Androida. Jest szyfrowana i obsługiwana przez Androida i Google, nie przez nas. Eksporty, które tworzysz (zip z Markdownem, zakładki HTML), trafiają tylko tam, gdzie je zapiszesz.</p>
+<p>Własna kopia zapasowa Androida (kopia konta Google i przenoszenie z urządzenia na urządzenie) może obejmować bazę i ustawienia Stasha, jeśli masz ją włączoną w ustawieniach Androida. Jest szyfrowana i obsługiwana przez Androida i Google, nie przez nas. Tekst zapisany ze strony za logowaniem trafia do kopii jak każdy inny artykuł. Przenoszenie z urządzenia na urządzenie przenosi też zapisane obrazy. Ciasteczka i logowania z przeglądarki w aplikacji nie trafiają do żadnej z nich. Eksporty, kopie i synchronizacja z folderem, które ustawisz (Markdown, kopia Stasha, zakładki HTML), trafiają tylko tam, gdzie wskażesz, i mogą zawierać zapisany tekst takich stron.</p>
 <h2>Usuwanie danych</h2>
-<p>Usuń artykuł w aplikacji albo wyczyść pamięć aplikacji / odinstaluj Stasha, żeby usunąć wszystko.</p>
+<p>Usuń artykuł w aplikacji. Zapisane ciasteczka i logowania usuniesz w <strong>Ustawienia, Prywatność, Wyczyść dane witryn przeglądarki</strong>. Żeby usunąć wszystko, wyczyść pamięć aplikacji albo odinstaluj Stasha. Pliki wyeksportowane lub zsynchronizowane do folderu zostają tam, gdzie je zapisałeś.</p>
 <h2>Dzieci</h2>
 <p>Stash nie jest skierowany do dzieci i nie zbiera danych osobowych od nikogo.</p>
 <h2>Zmiany</h2>
